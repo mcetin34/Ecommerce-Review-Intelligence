@@ -1,0 +1,26 @@
+# Core data analysis and NLP
+pandas
+numpy
+scipy
+nltk
+Unidecode
+gensim
+spacy
+
+# Machine learning and visualization
+scikit-learn
+xgboost
+matplotlib
+seaborn
+wordcloud
+
+# Pretrained ABSA model and inference
+torch
+transformers
+sentencepiece
+huggingface-hub
+tqdm
+
+# Notebook runtime
+ipython
+jupyter

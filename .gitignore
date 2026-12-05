@@ -1,0 +1,12 @@
+# Local data and generated artifacts
+*.json.gz
+*.csv
+*.pkl
+*.joblib
+*.bin
+*.safetensors
+*.model
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
